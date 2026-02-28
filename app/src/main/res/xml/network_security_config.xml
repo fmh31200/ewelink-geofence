@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <!-- eWeLink API — HTTPS only -->
+        <domain includeSubdomains="true">coolkit.cc</domain>
+    </domain-config>
+    <!-- OSMDroid tiles — HTTPS -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">openstreetmap.org</domain>
+    </domain-config>
+</network-security-config>

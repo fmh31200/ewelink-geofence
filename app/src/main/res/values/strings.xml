@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">eWeLink Géofence</string>
+    <string name="login_title">Connexion eWeLink</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="logout">Déconnexion</string>
+    <string name="service_active">Surveillance active</string>
+    <string name="service_inactive">Surveillance désactivée</string>
+    <string name="add_rule">Nouvelle règle</string>
+    <string name="no_rules">Aucune règle. Appuyez sur + pour en créer une.</string>
+    <string name="geofence_notification_title">eWeLink Géofence actif</string>
+    <string name="geofence_notification_text">Surveillance des zones en cours…</string>
+</resources>
